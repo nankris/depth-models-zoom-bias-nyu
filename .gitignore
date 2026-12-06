@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+*.pt
+*.bin
+*.safetensors
+hf-cache/
+models/
+data/
+*.tar
+*.npz
+results/example.png
+.DS_Store

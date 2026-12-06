@@ -1,0 +1,11 @@
+# Used for the reported run: PyTorch 2.15.0+cpu, Transformers 5.25.1, Ultralytics 8.4.226
+# Install a compatible CPU PyTorch wheel for the reported setup.
+torch
+transformers==5.25.1
+ultralytics==8.4.226
+numpy
+h5py
+requests
+opencv-python
+pillow
+matplotlib
